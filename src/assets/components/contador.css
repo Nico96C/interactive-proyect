@@ -1,0 +1,60 @@
+.splash__contador {
+  background: rgba(201, 168, 76, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  max-width: 500px;
+  margin-top: 50px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.splash__contador-titulo {
+  color: #94a3b8;
+  font-family: 'Cinzel', serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.splash__contador-grid {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.splash__contador-bloque {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(201, 168, 76, 0.2); /* Detalle dorado sutil */
+  border-radius: 8px;
+  padding: 10px 14px; /* Un poco más de aire a los lados */
+  min-width: 75px; /* Aumentado para que el número de 4 dígitos de los "Días" no se desborde */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: border-color 0.3s ease;
+}
+
+/* Efecto opcional para cuando el usuario pasa el mouse por la pantalla de inicio */
+.splash__contador-bloque:hover {
+  border-color: rgba(201, 168, 76, 0.5);
+}
+
+.splash__contador-bloque .num {
+  font-family: monospace; /* Mantiene ancho fijo para que no vibre la pantalla al cambiar los segundos */
+  font-size: 1.6rem; /* Un pelín más grande para resaltar el formato de 4 bloques */
+  font-weight: bold;
+  color: #f59e0b; /* Color ámbar/dorado */
+  text-shadow: 0 0 8px rgba(245, 158, 11, 0.25); /* Destello sutil mágico */
+}
+
+.splash__contador-bloque .lbl {
+  font-size: 0.7rem;
+  color: #64748b;
+  text-transform: uppercase;
+  margin-top: 4px;
+  letter-spacing: 0.05em;
+}
